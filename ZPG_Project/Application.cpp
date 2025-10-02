@@ -108,7 +108,7 @@ bool Application::Initialize()
 	glViewport(0, 0, width, height);
 
 	// Sets the key callback
-	glfwSetKeyCallback(_window, [](GLFWwindow* window, int key, int scancode, int action, int mods) 
+	glfwSetKeyCallback(_window, [](GLFWwindow* window, int key, int scancode, int action, int mods)
 		{
 			Application::GetInstance()->key_callback(window, key, scancode, action, mods);
 		}
@@ -120,25 +120,25 @@ bool Application::Initialize()
 		}
 	);
 
-	glfwSetMouseButtonCallback(_window, [](GLFWwindow* window, int button, int action, int mode) 
+	glfwSetMouseButtonCallback(_window, [](GLFWwindow* window, int button, int action, int mode)
 		{
 			Application::GetInstance()->button_callback(window, button, action, mode);
 		}
 	);
 
-	glfwSetWindowFocusCallback(_window, [](GLFWwindow* window, int focused) 
+	glfwSetWindowFocusCallback(_window, [](GLFWwindow* window, int focused)
 		{
 			Application::GetInstance()->window_focus_callback(window, focused);
 		}
 	);
 
-	glfwSetWindowIconifyCallback(_window, [](GLFWwindow* window, int iconified) 
+	glfwSetWindowIconifyCallback(_window, [](GLFWwindow* window, int iconified)
 		{
 			Application::GetInstance()->window_iconify_callback(window, iconified);
 		}
 	);
 
-	glfwSetWindowSizeCallback(_window, [](GLFWwindow* window, int width, int height) 
+	glfwSetWindowSizeCallback(_window, [](GLFWwindow* window, int width, int height)
 		{
 			Application::GetInstance()->window_size_callback(window, width, height);
 		});
@@ -189,9 +189,9 @@ void Application::CreateModels()
 	glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 0, NULL);
 }
 
-void Application::error_callback(int error, const char* description) 
-{ 
-	fputs(description, stderr); 
+void Application::error_callback(int error, const char* description)
+{
+	fputs(description, stderr);
 }
 
 void Application::key_callback(GLFWwindow* window, int key, int scancode, int action, int mods)
@@ -201,28 +201,28 @@ void Application::key_callback(GLFWwindow* window, int key, int scancode, int ac
 	printf("key_callback [%d,%d,%d,%d] \n", key, scancode, action, mods);
 }
 
-void Application::window_focus_callback(GLFWwindow* window, int focused) 
-{ 
-	printf("window_focus_callback \n"); 
+void Application::window_focus_callback(GLFWwindow* window, int focused)
+{
+	printf("window_focus_callback \n");
 }
 
-void Application::window_iconify_callback(GLFWwindow* window, int iconified) 
-{ 
-	printf("window_iconify_callback \n"); 
+void Application::window_iconify_callback(GLFWwindow* window, int iconified)
+{
+	printf("window_iconify_callback \n");
 }
 
-void Application::window_size_callback(GLFWwindow* window, int width, int height) 
+void Application::window_size_callback(GLFWwindow* window, int width, int height)
 {
 	printf("resize %d, %d \n", width, height);
 	glViewport(0, 0, width, height);
 }
 
-void Application::cursor_callback(GLFWwindow* window, double x, double y) 
+void Application::cursor_callback(GLFWwindow* window, double x, double y)
 {
-	printf("cursor_callback \n"); 
+	printf("cursor_callback \n");
 }
 
-void Application::button_callback(GLFWwindow* window, int button, int action, int mode) 
+void Application::button_callback(GLFWwindow* window, int button, int action, int mode)
 {
 	if (action == GLFW_PRESS) printf("button_callback [%d,%d,%d]\n", button, action, mode);
 }
