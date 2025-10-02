@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07735361-7AB6-49AD-B9D9-330BADCDE871}|ZPG_Project\\ZPG_Project.vcxproj|C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{07735361-7AB6-49AD-B9D9-330BADCDE871}|ZPG_Project\\ZPG_Project.vcxproj|solutionrelative:ZPG_Project\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07735361-7AB6-49AD-B9D9-330BADCDE871}|ZPG_Project\\ZPG_Project.vcxproj|C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\Application.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{07735361-7AB6-49AD-B9D9-330BADCDE871}|ZPG_Project\\ZPG_Project.vcxproj|solutionrelative:ZPG_Project\\Application.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07735361-7AB6-49AD-B9D9-330BADCDE871}|ZPG_Project\\ZPG_Project.vcxproj|C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{07735361-7AB6-49AD-B9D9-330BADCDE871}|ZPG_Project\\ZPG_Project.vcxproj|solutionrelative:ZPG_Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Application.h",
+              "DocumentMoniker": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\Application.h",
+              "RelativeDocumentMoniker": "ZPG_Project\\Application.h",
+              "ToolTip": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\Application.h",
+              "RelativeToolTip": "ZPG_Project\\Application.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-02T12:07:52.971Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Application.cpp",
+              "DocumentMoniker": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\Application.cpp",
+              "RelativeDocumentMoniker": "ZPG_Project\\Application.cpp",
+              "ToolTip": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\Application.cpp",
+              "RelativeToolTip": "ZPG_Project\\Application.cpp",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAEAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-02T12:08:23.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\main.cpp",
+              "RelativeDocumentMoniker": "ZPG_Project\\main.cpp",
+              "ToolTip": "C:\\00_Osobni\\VSB\\5_Semestr\\ZPG\\ZPG_Project\\ZPG_Project\\main.cpp",
+              "RelativeToolTip": "ZPG_Project\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-02T11:57:31.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
